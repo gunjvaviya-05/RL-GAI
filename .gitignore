@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+
+# Backup files and folders
+*.bak
+backup_before_eval_*/
+src_backup_before_cleanup/
+
+# Model checkpoints
+checkpoints/
+
+# Notebook temporary files
+.ipynb_checkpoints/
+# Backup files
+*.bak
+backup_before_eval_*/
+src_backup_before_cleanup/
+
+# Model checkpoints
+checkpoints/
+
+# Notebook temporary files
+.ipynb_checkpoints/
