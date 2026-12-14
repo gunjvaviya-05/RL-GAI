@@ -1,0 +1,23 @@
+RL-BASED ECG ARRHYTHMIA CLASSIFICATION
+==================================================
+
+Evaluation split: validation
+Classifier: CNN
+Policy: existing trained RL policy
+Seeds: [0, 1, 2]
+
+SUMMARY METRICS
+accuracy: 0.989163 +/- 0.000419
+macro_f1: 0.935985 +/- 0.000944
+macro_precision: 0.940059 +/- 0.006671
+macro_recall: 0.932889 +/- 0.004958
+
+PER-SEED RESULTS
+Seed 0: accuracy=0.988960, macro-F1=0.935730
+Actions: F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi
+Seed 1: accuracy=0.989645, macro-F1=0.937030
+Actions: F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi
+Seed 2: accuracy=0.988884, macro-F1=0.935195
+Actions: F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi, F-hi
+
+Interpretation note: these are validation results, not an untouched independent test evaluation. Report the actual selected actions; do not describe the policy as adaptive if it repeatedly selects one action.

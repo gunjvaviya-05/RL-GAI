@@ -1,0 +1,21 @@
+episode,return,start_macro_f1,final_macro_f1,actions,loss
+1,1.1187576967982782,,0.9482640177842588,Q-mid V-lo F-mid none S-mid V-mid none F-mid Q-lo F-hi Q-mid Q-lo,-0.6064680814743042
+2,0.6826609210408076,,0.9443030500266841,V-hi V-lo F-lo F-lo V-lo Q-mid S-hi V-lo V-hi V-hi Q-mid S-hi,-0.6229054927825928
+3,-4.207654335143508,,0.895199897464841,none F-hi V-lo S-lo F-mid F-lo F-hi Q-hi V-mid Q-mid S-lo F-lo,-0.7060520052909851
+4,0.20653459623027892,,0.9391417867785788,Q-mid F-hi F-lo F-hi F-lo V-hi Q-lo none F-lo none Q-hi S-hi,0.8167567253112793
+5,0.4859461982431324,,0.9423359027987074,S-mid Q-mid Q-hi F-mid V-lo F-hi Q-mid F-lo Q-lo Q-hi Q-hi S-hi,-0.6889801025390625
+6,-0.3981830943816935,,0.9326946098724591,S-mid Q-lo none none none Q-lo S-hi F-lo Q-lo Q-mid S-mid none,-0.9431861639022827
+7,0.06498601480630306,,0.9375263009643391,none none S-mid S-mid none Q-hi F-mid V-hi S-mid Q-mid S-hi V-lo,-0.28560417890548706
+8,-0.4251596541814431,,0.9332248442744616,V-mid Q-lo Q-mid F-lo S-mid S-mid S-hi F-lo S-hi Q-mid F-mid V-lo,0.5864552855491638
+9,0.2829869206167999,,0.940106310022444,S-hi Q-lo Q-hi none F-hi F-hi V-hi F-lo F-lo Q-mid Q-mid F-mid,-1.9464819431304932
+10,0.7033557215026498,,0.9443099980313026,S-mid S-mid V-mid V-mid Q-lo Q-mid F-hi Q-lo Q-mid V-lo none V-lo,0.5263531804084778
+11,0.28997291822574045,,0.9403761699985335,F-lo S-lo Q-mid V-mid S-mid V-mid V-lo F-mid F-lo V-lo V-mid V-hi,-0.06155955791473389
+12,0.4775657912131069,,0.9420520987284071,S-mid F-hi Q-mid V-hi S-hi Q-lo F-lo Q-lo F-lo S-hi Q-hi none,-0.80259108543396
+13,0.3712821543668676,,0.9409892623599447,F-lo F-lo F-hi Q-mid S-lo none S-mid F-lo V-lo F-mid S-mid V-mid,-1.025858998298645
+14,0.16132528922385486,,0.9388896937085146,Q-mid Q-lo F-lo V-hi Q-hi V-hi Q-hi V-lo none V-lo S-lo Q-mid,-0.4566909968852997
+15,0.38012605103290975,,0.9412777013266052,S-mid Q-hi V-mid S-mid F-hi Q-mid V-hi Q-hi Q-lo F-hi F-lo V-mid,0.2901988923549652
+16,0.5234131188217429,,0.9427105720044935,V-lo F-hi F-hi V-mid Q-mid Q-mid S-mid F-lo F-mid Q-lo S-mid F-mid,1.3978430032730103
+17,0.6742293059381522,,0.9442187338756576,V-hi Q-mid S-mid Q-mid Q-hi F-hi S-hi V-mid F-hi V-lo V-lo V-hi,0.08544978499412537
+18,0.8750892895757235,,0.9460273337120333,V-hi Q-mid Q-mid Q-lo S-hi S-hi Q-hi Q-mid none Q-mid Q-hi S-hi,-0.12690836191177368
+19,0.3617729604592168,,0.9406941704208682,F-lo V-mid none Q-mid S-hi Q-hi none F-lo Q-hi F-lo V-hi Q-mid,-0.09396716952323914
+20,0.8523052718168844,,0.9459994935344449,S-mid F-hi V-hi F-lo V-lo S-lo V-lo S-lo S-mid V-lo Q-mid S-mid,0.31335341930389404
